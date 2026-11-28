@@ -1,0 +1,2 @@
+# ViteEnv
+Requires Node.js 20.19+ or 22.12+ (use a supported LTS). Run npm install, then npm run dev. For production run npm run build and npm run preview. API URLs are demonstration placeholders; no backend is required. VITE_ variables are public. The dashboard reports configuration, not measured performance. The @ alias points to src. SVG imports are emitted as hashed assets; JS and CSS are optimized during production builds.
